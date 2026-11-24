@@ -1,7 +1,7 @@
 #ifndef _STORAGE_HPP_
 #define _STORAGE_HPP_
 
-#include "ServiceFunctions.hpp"
+#include "Accounts.hpp"
 
 extern size_t sizeSt;
 
@@ -13,6 +13,7 @@ extern bool IsStorageCreated;
 
 extern size_t maxStorageSize;
 extern size_t currentStorageSize;
+
 extern double maxPrice;
 
 void CreateStorage(int mode = 0);
@@ -23,5 +24,8 @@ void ChangePrice();
 
 void ChangeStorage();
 void AddNewProduct();
+void ChangeProductName();
+void DeleteProduct();
+void ChangeStorageLimits();
 
 #endif // !_STORAGE_HPP_

@@ -12,4 +12,7 @@ extern std::wstring* passArr;
 extern std::wstring* statusArr;
 extern size_t* userId;
 
+void ChangeAccounts();
+void CreateNewAccount();
+
 #endif // !_ACCOUNTS_HPP_
