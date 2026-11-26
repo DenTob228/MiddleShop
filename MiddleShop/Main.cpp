@@ -13,6 +13,8 @@ int main()
 	delete[]loginArr;
 	delete[]passArr;
 	delete[]statusArr;
+	delete[]salesArr;
+	delete[]fineArr;
 
 	if (!IsStorageCreated)
 	{
